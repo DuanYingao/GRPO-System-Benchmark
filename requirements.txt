@@ -1,0 +1,5 @@
+torch>=2.4.0
+transformers>=4.46.0
+peft>=0.13.0
+vllm==0.3.5  # 按实际环境版本调整
+accelerate>=0.34.0
